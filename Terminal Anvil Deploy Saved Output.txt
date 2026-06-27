@@ -1,0 +1,49 @@
+spider@Pratiks-MacBook-Pro foundry-Proxy % source .env
+spider@Pratiks-MacBook-Pro foundry-Proxy % forge script script/ProxyScript.s.sol --rpc-url $ANVIL_RPC --private-key $ANVIL_PRIVATE_KEY --broadcast
+[⠊] Compiling...
+No files changed, compilation skipped
+Script ran successfully.
+
+== Return ==
+0: contract B 0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9
+1: contract A 0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 1.760361701 gwei
+
+Estimated total gas used for script: 808212
+
+Estimated amount required: 0.001422745451088612 ETH
+
+==========================
+
+##### anvil-hardhat
+✅  [Success] Hash: 0xf19e88abfc77430fb7d16c31a6672328a38f06bc60c41f5e23e05b14546a26b5
+Contract Address: 0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9
+Block: 3
+Paid: 0.000172489482949356 ETH (223812 gas * 0.770689163 gwei)
+
+
+##### anvil-hardhat
+✅  [Success] Hash: 0xe90e3bc3034f362987d5e6df343e6ae8b675f1c012ad7539818cf041fb8155e8
+Contract Address: 0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9
+Block: 4
+Paid: 0.00026889025459059 ETH (397890 gas * 0.675790431 gwei)
+
+✅ Sequence #1 on anvil-hardhat | Total Paid: 0.000441379737539946 ETH (621702 gas * avg 0.723239797 gwei)
+                                                                                                    
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /Users/spider/foundry/foundry-Proxy/broadcast/ProxyScript.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /Users/spider/foundry/foundry-Proxy/cache/ProxyScript.s.sol/31337/run-latest.json
+
+spider@Pratiks-MacBook-Pro foundry-Proxy % 
